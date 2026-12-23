@@ -1,8 +1,6 @@
 # Quantum Security Labs
 
-Hands-on labs for the Udemy course **Quantum Computing Security and Risk Masterclass (2027 edition)**.
-
-> **Last verified: 6 December 2026.** Every command-line lab was run end to end, and every "Expected output" block was captured from a real run.
+Hands-on labs for the Udemy course **Quantum Computing Security and Risk Masterclass**.
 
 These labs are written for security, risk and GRC professionals. **You don't need to be able to code.** Tracks 1 and 2 use copy-paste steps, and each step explains *why* you're doing it.
 

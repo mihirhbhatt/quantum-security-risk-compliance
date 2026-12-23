@@ -28,7 +28,7 @@ docker compose version
 With git:
 
 ```bash
-git clone <this repository's URL>
+git clone https://github.com/mihirhbhatt/quantum-security-risk-compliance.git
 ```
 
 Or on the GitHub page click **Code → Download ZIP** and unzip it.
