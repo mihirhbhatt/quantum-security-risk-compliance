@@ -14,6 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Allow toolbox to write to the work directory
+        run: chmod 0777 environment/work
+
       - name: Build environment and run Labs 5-11
         run: bash scripts/test_labs.sh
 

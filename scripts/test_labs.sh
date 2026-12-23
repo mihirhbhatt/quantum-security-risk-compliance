@@ -28,7 +28,10 @@ check() { # check "description" "needle" "haystack"
   if grep -qF -- "$2" <<<"$3"; then echo "  PASS  $1"; PASS=$((PASS+1));
   else echo "  FAIL  $1  (expected: $2)"; FAIL=$((FAIL+1)); fi
 }
-W=$(mktemp -d ~/work/test.XXXX)
+W=$(mktemp -d ~/work/test.XXXX) || {
+  echo "ERROR: Cannot create a test directory in ~/work; check the host work directory permissions." >&2
+  exit 1
+}
 trap 'rm -rf "$W"' EXIT
 
 echo "-- verify.sh"

@@ -107,6 +107,7 @@ Your prompt changes to `student@…:~/work$`. You're now inside the toolbox, and
 | Build fails at `apt-get update` | Network or proxy issue. The build downloads from `snapshot.debian.org` and `pypi.org`. Corporate proxies may block these; try another network, or ask IT. |
 | `port is already allocated` | The lab doesn't publish ports to your computer, so this means another project is clashing. Run `docker compose down` in that project. |
 | `verify.sh` fails | Rebuild without the cache: `docker compose build --no-cache` then `docker compose up -d`. |
+| Linux: `Permission denied` when writing to `~/work` | The bind-mounted `environment/work` directory must be writable by the container's `student` user. Adjust its host permissions or ACL for that user. For a disposable, non-sensitive checkout, `chmod 0777 work` from `environment/` permits all local users to write there; do not use this for sensitive files. |
 | SSH labs say `Permission denied (publickey)` | Restart the toolbox: `docker compose restart toolbox`. |
 | Windows: `bash\r: No such file or directory` | Git changed the line endings. Run `git config --global core.autocrlf input`, delete the folder and clone again. |
 | Apple silicon or Intel? | Both work. The images are built for your computer's architecture automatically. |
