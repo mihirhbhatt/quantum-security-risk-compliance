@@ -45,7 +45,7 @@ Then put it all together in the **[capstone: your Quantum Readiness Pack](capsto
 - **Track 2 (Labs 5–9) and Labs 10–11:** set up the lab environment once (about 10 minutes), following **[SETUP.md](SETUP.md)**. In short:
 
   ```bash
-  git clone <this repository>
+  git clone https://github.com/mihirhbhatt/quantum-security-risk-compliance.git
   cd <repository folder>/environment
   docker compose up -d --build
   docker compose exec toolbox verify.sh
